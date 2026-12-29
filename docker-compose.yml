@@ -1,0 +1,46 @@
+name: mc-ai-arena
+
+services:
+  # Throwaway arena server. Ports are bound to 127.0.0.1, so only this PC can join.
+  # EULA=TRUE accepts the Minecraft EULA: https://aka.ms/MinecraftEULA
+  arena:
+    image: itzg/minecraft-server:latest
+    container_name: mc-ai-arena
+    environment:
+      EULA: "TRUE"
+      TYPE: PAPER
+      VERSION: "1.21.1"
+      MEMORY: 2G
+      ONLINE_MODE: "FALSE" # bots have no Microsoft accounts
+      LEVEL_TYPE: "minecraft:flat"
+      GENERATE_STRUCTURES: "false"
+      SPAWN_PROTECTION: "0"
+      VIEW_DISTANCE: "6"
+      ALLOW_FLIGHT: "TRUE"
+      ENABLE_RCON: "TRUE"
+      RCON_PASSWORD: local-arena-only
+    ports:
+      - "127.0.0.1:25570:25565"
+      - "127.0.0.1:25580:25575"
+
+  # Plays a match and films it without a Minecraft client:
+  #   docker compose run --rm match
+  match:
+    build: .
+    profiles: [match]
+    depends_on:
+      arena:
+        condition: service_healthy
+    shm_size: 1gb
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MC_HOST: arena
+      MC_PORT: "25565"
+      RCON_HOST: arena
+      RCON_PORT: "25575"
+      RECORDER: viewer
+      SPECTATOR_NAME: ""
+    volumes:
+      - ./output:/app/output

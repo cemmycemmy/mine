@@ -1,0 +1,2017 @@
+{
+  "brain": "scripted",
+  "recorder": "viewer",
+  "events": [
+    {
+      "timestamp": "2026-12-28T19:15:34.221Z",
+      "matchTime": 0,
+      "type": "match_start"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:34.235Z",
+      "matchTime": 0.014,
+      "type": "decision",
+      "player": "Bot1",
+      "state": {
+        "name": "Bot1",
+        "health": 20,
+        "lastAttacker": null,
+        "opponents": [
+          {
+            "name": "Bot2",
+            "health": 20,
+            "distance": 15.6
+          },
+          {
+            "name": "Bot3",
+            "health": 20,
+            "distance": 15.6
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot2",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:34.257Z",
+      "matchTime": 0.036,
+      "type": "decision",
+      "player": "Bot2",
+      "state": {
+        "name": "Bot2",
+        "health": 20,
+        "lastAttacker": null,
+        "opponents": [
+          {
+            "name": "Bot1",
+            "health": 20,
+            "distance": 15.6
+          },
+          {
+            "name": "Bot3",
+            "health": 20,
+            "distance": 15.6
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot1",
+      "chat": "You're going down, Bot1!",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:34.276Z",
+      "matchTime": 0.055,
+      "type": "chat",
+      "player": "Bot2",
+      "message": "You're going down, Bot1!"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:34.301Z",
+      "matchTime": 0.08,
+      "type": "decision",
+      "player": "Bot3",
+      "state": {
+        "name": "Bot3",
+        "health": 20,
+        "lastAttacker": null,
+        "opponents": [
+          {
+            "name": "Bot1",
+            "health": 20,
+            "distance": 15.6
+          },
+          {
+            "name": "Bot2",
+            "health": 20,
+            "distance": 15.6
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot1",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:35.919Z",
+      "matchTime": 1.698,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 19.5,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:35.989Z",
+      "matchTime": 1.768,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 19.5,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:36.789Z",
+      "matchTime": 2.568,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 19,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:36.797Z",
+      "matchTime": 2.576,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 19,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:37.289Z",
+      "matchTime": 3.068,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.4,
+      "health": 18.6,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:37.489Z",
+      "matchTime": 3.268,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.8,
+      "health": 18.2,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:38.437Z",
+      "matchTime": 4.216,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 17.7,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:38.937Z",
+      "matchTime": 4.716,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 17.2,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:39.236Z",
+      "matchTime": 5.015,
+      "type": "decision",
+      "player": "Bot1",
+      "state": {
+        "name": "Bot1",
+        "health": 17.2,
+        "lastAttacker": "Bot2",
+        "opponents": [
+          {
+            "name": "Bot2",
+            "health": 18.6,
+            "distance": 4.7
+          },
+          {
+            "name": "Bot3",
+            "health": 20,
+            "distance": 4
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot3",
+      "chat": "Bot3, is that all you have?",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:39.248Z",
+      "matchTime": 5.027,
+      "type": "chat",
+      "player": "Bot1",
+      "message": "Bot3, is that all you have?"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:39.272Z",
+      "matchTime": 5.051,
+      "type": "decision",
+      "player": "Bot2",
+      "state": {
+        "name": "Bot2",
+        "health": 18.6,
+        "lastAttacker": "Bot1",
+        "opponents": [
+          {
+            "name": "Bot1",
+            "health": 17.2,
+            "distance": 4.7
+          },
+          {
+            "name": "Bot3",
+            "health": 20,
+            "distance": 1.4
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot3",
+      "chat": "Nowhere to hide, Bot3.",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:39.294Z",
+      "matchTime": 5.073,
+      "type": "chat",
+      "player": "Bot2",
+      "message": "Nowhere to hide, Bot3."
+    },
+    {
+      "timestamp": "2026-12-28T19:15:39.316Z",
+      "matchTime": 5.095,
+      "type": "decision",
+      "player": "Bot3",
+      "state": {
+        "name": "Bot3",
+        "health": 20,
+        "lastAttacker": null,
+        "opponents": [
+          {
+            "name": "Bot1",
+            "health": 17.2,
+            "distance": 4
+          },
+          {
+            "name": "Bot2",
+            "health": 18.6,
+            "distance": 1.4
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot1",
+      "chat": "Coming for you, Bot1!",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:39.337Z",
+      "matchTime": 5.116,
+      "type": "chat",
+      "player": "Bot3",
+      "message": "Coming for you, Bot1!"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:39.440Z",
+      "matchTime": 5.219,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.2,
+      "health": 17,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:39.454Z",
+      "matchTime": 5.233,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.4,
+      "health": 19.6,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:39.938Z",
+      "matchTime": 5.717,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.4,
+      "health": 19.3,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:40.038Z",
+      "matchTime": 5.817,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 16.5,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:40.589Z",
+      "matchTime": 6.368,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.4,
+      "health": 16,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:40.638Z",
+      "matchTime": 6.417,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 18.8,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:41.139Z",
+      "matchTime": 6.918,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.4,
+      "health": 15.6,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:41.488Z",
+      "matchTime": 7.267,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 18.3,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:41.841Z",
+      "matchTime": 7.62,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.8,
+      "health": 14.8,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:42.187Z",
+      "matchTime": 7.966,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 17.8,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:42.488Z",
+      "matchTime": 8.267,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 14.3,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:42.838Z",
+      "matchTime": 8.617,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 17.3,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:43.188Z",
+      "matchTime": 8.967,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.8,
+      "health": 13.5,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:43.438Z",
+      "matchTime": 9.217,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 16.8,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:43.741Z",
+      "matchTime": 9.52,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.7,
+      "health": 12.8,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:44.038Z",
+      "matchTime": 9.817,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.4,
+      "health": 16.3,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:44.236Z",
+      "matchTime": 10.015,
+      "type": "decision",
+      "player": "Bot1",
+      "state": {
+        "name": "Bot1",
+        "health": 12.8,
+        "lastAttacker": "Bot3",
+        "opponents": [
+          {
+            "name": "Bot2",
+            "health": 18.6,
+            "distance": 1.6
+          },
+          {
+            "name": "Bot3",
+            "health": 16.3,
+            "distance": 4.3
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot3",
+      "chat": "Nowhere to hide, Bot3.",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:44.245Z",
+      "matchTime": 10.024,
+      "type": "chat",
+      "player": "Bot1",
+      "message": "Nowhere to hide, Bot3."
+    },
+    {
+      "timestamp": "2026-12-28T19:15:44.267Z",
+      "matchTime": 10.046,
+      "type": "decision",
+      "player": "Bot2",
+      "state": {
+        "name": "Bot2",
+        "health": 18.6,
+        "lastAttacker": "Bot1",
+        "opponents": [
+          {
+            "name": "Bot1",
+            "health": 12.8,
+            "distance": 1.6
+          },
+          {
+            "name": "Bot3",
+            "health": 16.3,
+            "distance": 3.3
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot1",
+      "chat": "Bot1, is that all you have?",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:44.290Z",
+      "matchTime": 10.069,
+      "type": "chat",
+      "player": "Bot2",
+      "message": "Bot1, is that all you have?"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:44.311Z",
+      "matchTime": 10.09,
+      "type": "decision",
+      "player": "Bot3",
+      "state": {
+        "name": "Bot3",
+        "health": 16.3,
+        "lastAttacker": "Bot1",
+        "opponents": [
+          {
+            "name": "Bot1",
+            "health": 12.8,
+            "distance": 4.3
+          },
+          {
+            "name": "Bot2",
+            "health": 18.6,
+            "distance": 3.3
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot2",
+      "chat": "Nowhere to hide, Bot2.",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:44.334Z",
+      "matchTime": 10.113,
+      "type": "chat",
+      "player": "Bot3",
+      "message": "Nowhere to hide, Bot2."
+    },
+    {
+      "timestamp": "2026-12-28T19:15:44.390Z",
+      "matchTime": 10.169,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 18.1,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:44.404Z",
+      "matchTime": 10.183,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.2,
+      "health": 12.6,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:44.688Z",
+      "matchTime": 10.467,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.8,
+      "health": 15.5,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:45.242Z",
+      "matchTime": 11.021,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 12.1,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:45.438Z",
+      "matchTime": 11.217,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 17.6,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:45.987Z",
+      "matchTime": 11.766,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.4,
+      "health": 17.2,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:46.038Z",
+      "matchTime": 11.817,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 11.6,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:46.589Z",
+      "matchTime": 12.368,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.4,
+      "health": 11.2,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:47.040Z",
+      "matchTime": 12.819,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 15,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:47.089Z",
+      "matchTime": 12.868,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 16.7,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:47.238Z",
+      "matchTime": 13.017,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 10.7,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:47.939Z",
+      "matchTime": 13.718,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 10.2,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:48.639Z",
+      "matchTime": 14.418,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 9.7,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:48.738Z",
+      "matchTime": 14.517,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 14.5,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:49.236Z",
+      "matchTime": 15.015,
+      "type": "decision",
+      "player": "Bot1",
+      "state": {
+        "name": "Bot1",
+        "health": 9.7,
+        "lastAttacker": "Bot2",
+        "opponents": [
+          {
+            "name": "Bot2",
+            "health": 16.7,
+            "distance": 4.7
+          },
+          {
+            "name": "Bot3",
+            "health": 14.5,
+            "distance": 2.6
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot3",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:49.247Z",
+      "matchTime": 15.026,
+      "type": "decision",
+      "player": "Bot2",
+      "state": {
+        "name": "Bot2",
+        "health": 16.7,
+        "lastAttacker": "Bot3",
+        "opponents": [
+          {
+            "name": "Bot1",
+            "health": 9.7,
+            "distance": 4.7
+          },
+          {
+            "name": "Bot3",
+            "health": 14.5,
+            "distance": 6.9
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot1",
+      "chat": "You're going down, Bot1!",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:49.271Z",
+      "matchTime": 15.05,
+      "type": "chat",
+      "player": "Bot2",
+      "message": "You're going down, Bot1!"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:49.296Z",
+      "matchTime": 15.075,
+      "type": "decision",
+      "player": "Bot3",
+      "state": {
+        "name": "Bot3",
+        "health": 14.5,
+        "lastAttacker": "Bot1",
+        "opponents": [
+          {
+            "name": "Bot1",
+            "health": 9.7,
+            "distance": 2.6
+          },
+          {
+            "name": "Bot2",
+            "health": 16.7,
+            "distance": 6.9
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot1",
+      "chat": "Bot1, is that all you have?",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:49.317Z",
+      "matchTime": 15.096,
+      "type": "chat",
+      "player": "Bot3",
+      "message": "Bot1, is that all you have?"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:49.345Z",
+      "matchTime": 15.124,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.4,
+      "health": 14.2,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:49.440Z",
+      "matchTime": 15.219,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 9.2,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:50.139Z",
+      "matchTime": 15.918,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 8.7,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:50.688Z",
+      "matchTime": 16.467,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 8.2,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:51.188Z",
+      "matchTime": 16.967,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.4,
+      "health": 7.8,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:51.337Z",
+      "matchTime": 17.116,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 13.7,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:51.738Z",
+      "matchTime": 17.517,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 7.3,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:52.437Z",
+      "matchTime": 18.216,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 6.8,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:52.989Z",
+      "matchTime": 18.768,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.4,
+      "health": 6.4,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:53.091Z",
+      "matchTime": 18.87,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 13.2,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:53.691Z",
+      "matchTime": 19.47,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 12.7,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:53.699Z",
+      "matchTime": 19.478,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 5.9,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:54.237Z",
+      "matchTime": 20.016,
+      "type": "decision",
+      "player": "Bot1",
+      "state": {
+        "name": "Bot1",
+        "health": 5.9,
+        "lastAttacker": "Bot2",
+        "opponents": [
+          {
+            "name": "Bot2",
+            "health": 16.7,
+            "distance": 3.1
+          },
+          {
+            "name": "Bot3",
+            "health": 12.7,
+            "distance": 0.3
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot3",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:54.243Z",
+      "matchTime": 20.022,
+      "type": "decision",
+      "player": "Bot2",
+      "state": {
+        "name": "Bot2",
+        "health": 16.7,
+        "lastAttacker": "Bot3",
+        "opponents": [
+          {
+            "name": "Bot1",
+            "health": 5.9,
+            "distance": 3.1
+          },
+          {
+            "name": "Bot3",
+            "health": 12.7,
+            "distance": 3.4
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot1",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:54.272Z",
+      "matchTime": 20.051,
+      "type": "decision",
+      "player": "Bot3",
+      "state": {
+        "name": "Bot3",
+        "health": 12.7,
+        "lastAttacker": "Bot1",
+        "opponents": [
+          {
+            "name": "Bot1",
+            "health": 5.9,
+            "distance": 0.3
+          },
+          {
+            "name": "Bot2",
+            "health": 16.7,
+            "distance": 3.4
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot1",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:54.342Z",
+      "matchTime": 20.121,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 12.2,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:54.356Z",
+      "matchTime": 20.135,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 5.4,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:54.942Z",
+      "matchTime": 20.721,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 11.7,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:55.033Z",
+      "matchTime": 20.812,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 4.9,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:55.844Z",
+      "matchTime": 21.623,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 4.4,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:56.335Z",
+      "matchTime": 22.114,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 11.2,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:56.685Z",
+      "matchTime": 22.464,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 3.9,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:57.184Z",
+      "matchTime": 22.963,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.4,
+      "health": 3.5,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:57.683Z",
+      "matchTime": 23.462,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 10.7,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:57.935Z",
+      "matchTime": 23.714,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.4,
+      "health": 3.2,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:58.234Z",
+      "matchTime": 24.013,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.7,
+      "health": 10,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:58.535Z",
+      "matchTime": 24.314,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 2.7,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:58.784Z",
+      "matchTime": 24.563,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.4,
+      "health": 9.6,
+      "attacker": "Bot1"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:59.184Z",
+      "matchTime": 24.963,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 2.2,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:59.238Z",
+      "matchTime": 25.017,
+      "type": "decision",
+      "player": "Bot1",
+      "state": {
+        "name": "Bot1",
+        "health": 2.2,
+        "lastAttacker": "Bot2",
+        "opponents": [
+          {
+            "name": "Bot2",
+            "health": 16.7,
+            "distance": 3.5
+          },
+          {
+            "name": "Bot3",
+            "health": 9.6,
+            "distance": 3.6
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot2",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:59.250Z",
+      "matchTime": 25.029,
+      "type": "decision",
+      "player": "Bot2",
+      "state": {
+        "name": "Bot2",
+        "health": 16.7,
+        "lastAttacker": "Bot3",
+        "opponents": [
+          {
+            "name": "Bot1",
+            "health": 2.2,
+            "distance": 3.5
+          },
+          {
+            "name": "Bot3",
+            "health": 9.6,
+            "distance": 2
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot1",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:59.277Z",
+      "matchTime": 25.056,
+      "type": "decision",
+      "player": "Bot3",
+      "state": {
+        "name": "Bot3",
+        "health": 9.6,
+        "lastAttacker": "Bot1",
+        "opponents": [
+          {
+            "name": "Bot1",
+            "health": 2.2,
+            "distance": 3.6
+          },
+          {
+            "name": "Bot2",
+            "health": 16.7,
+            "distance": 2
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot2",
+      "chat": "Bot2, is that all you have?",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:59.308Z",
+      "matchTime": 25.087,
+      "type": "chat",
+      "player": "Bot3",
+      "message": "Bot2, is that all you have?"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:59.384Z",
+      "matchTime": 25.163,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.1,
+      "health": 16.6,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:59.883Z",
+      "matchTime": 25.662,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 1.7,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:15:59.934Z",
+      "matchTime": 25.713,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.4,
+      "health": 16.2,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:00.434Z",
+      "matchTime": 26.213,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.4,
+      "health": 15.8,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:00.484Z",
+      "matchTime": 26.263,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 1.2,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:01.084Z",
+      "matchTime": 26.863,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 0.7,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:01.184Z",
+      "matchTime": 26.963,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 15.3,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:01.683Z",
+      "matchTime": 27.462,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.5,
+      "health": 0.2,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:01.784Z",
+      "matchTime": 27.563,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 14.8,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:02.383Z",
+      "matchTime": 28.162,
+      "type": "damage",
+      "player": "Bot1",
+      "amount": 0.2,
+      "health": 0,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:02.394Z",
+      "matchTime": 28.173,
+      "type": "death",
+      "player": "Bot1",
+      "killer": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:02.444Z",
+      "matchTime": 28.223,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 14.3,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:02.983Z",
+      "matchTime": 28.762,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.4,
+      "health": 13.9,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:03.734Z",
+      "matchTime": 29.513,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 13.4,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:04.238Z",
+      "matchTime": 30.017,
+      "type": "decision",
+      "player": "Bot2",
+      "state": {
+        "name": "Bot2",
+        "health": 13.4,
+        "lastAttacker": "Bot3",
+        "opponents": [
+          {
+            "name": "Bot3",
+            "health": 9.6,
+            "distance": 3.2
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot3",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:04.248Z",
+      "matchTime": 30.027,
+      "type": "decision",
+      "player": "Bot3",
+      "state": {
+        "name": "Bot3",
+        "health": 9.6,
+        "lastAttacker": "Bot1",
+        "opponents": [
+          {
+            "name": "Bot2",
+            "health": 13.4,
+            "distance": 3.2
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot2",
+      "chat": "Nowhere to hide, Bot2.",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:04.278Z",
+      "matchTime": 30.057,
+      "type": "chat",
+      "player": "Bot3",
+      "message": "Nowhere to hide, Bot2."
+    },
+    {
+      "timestamp": "2026-12-28T19:16:04.334Z",
+      "matchTime": 30.113,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 9.1,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:05.084Z",
+      "matchTime": 30.863,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 8.6,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:05.684Z",
+      "matchTime": 31.463,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.2,
+      "health": 8.3,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:05.883Z",
+      "matchTime": 31.662,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 12.9,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:06.383Z",
+      "matchTime": 32.162,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.4,
+      "health": 12.5,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:06.433Z",
+      "matchTime": 32.212,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 7.8,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:07.184Z",
+      "matchTime": 32.963,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 7.3,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:07.284Z",
+      "matchTime": 33.063,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 12,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:07.883Z",
+      "matchTime": 33.662,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 6.8,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:07.983Z",
+      "matchTime": 33.762,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 11.5,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:08.483Z",
+      "matchTime": 34.262,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.4,
+      "health": 11.1,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:08.632Z",
+      "matchTime": 34.411,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 6.3,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:09.084Z",
+      "matchTime": 34.863,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 10.6,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:09.234Z",
+      "matchTime": 35.013,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.1,
+      "health": 6.2,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:09.242Z",
+      "matchTime": 35.021,
+      "type": "decision",
+      "player": "Bot2",
+      "state": {
+        "name": "Bot2",
+        "health": 10.6,
+        "lastAttacker": "Bot3",
+        "opponents": [
+          {
+            "name": "Bot3",
+            "health": 6.2,
+            "distance": 3.7
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot3",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:09.269Z",
+      "matchTime": 35.048,
+      "type": "decision",
+      "player": "Bot3",
+      "state": {
+        "name": "Bot3",
+        "health": 6.2,
+        "lastAttacker": "Bot2",
+        "opponents": [
+          {
+            "name": "Bot2",
+            "health": 10.6,
+            "distance": 3.7
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot2",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:10.133Z",
+      "matchTime": 35.912,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 10.1,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:10.533Z",
+      "matchTime": 36.312,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 5.7,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:11.286Z",
+      "matchTime": 37.065,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 5.2,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:11.485Z",
+      "matchTime": 37.264,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 9.6,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:12.085Z",
+      "matchTime": 37.864,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 9.1,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:12.434Z",
+      "matchTime": 38.213,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.8,
+      "health": 4.4,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:12.985Z",
+      "matchTime": 38.764,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.4,
+      "health": 4,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:13.035Z",
+      "matchTime": 38.814,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 8.6,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:13.534Z",
+      "matchTime": 39.313,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.4,
+      "health": 8.3,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:13.833Z",
+      "matchTime": 39.612,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 3.5,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:14.083Z",
+      "matchTime": 39.862,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.2,
+      "health": 8.1,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:14.243Z",
+      "matchTime": 40.022,
+      "type": "decision",
+      "player": "Bot2",
+      "state": {
+        "name": "Bot2",
+        "health": 8.1,
+        "lastAttacker": "Bot3",
+        "opponents": [
+          {
+            "name": "Bot3",
+            "health": 3.5,
+            "distance": 4.3
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot3",
+      "chat": "Nowhere to hide, Bot3.",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:14.250Z",
+      "matchTime": 40.029,
+      "type": "chat",
+      "player": "Bot2",
+      "message": "Nowhere to hide, Bot3."
+    },
+    {
+      "timestamp": "2026-12-28T19:16:14.281Z",
+      "matchTime": 40.06,
+      "type": "decision",
+      "player": "Bot3",
+      "state": {
+        "name": "Bot3",
+        "health": 3.5,
+        "lastAttacker": "Bot2",
+        "opponents": [
+          {
+            "name": "Bot2",
+            "health": 8.1,
+            "distance": 4.3
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot2",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:14.733Z",
+      "matchTime": 40.512,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 7.6,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:15.534Z",
+      "matchTime": 41.313,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 7.1,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:16.085Z",
+      "matchTime": 41.864,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.2,
+      "health": 6.9,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:16.233Z",
+      "matchTime": 42.012,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 3,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:16.783Z",
+      "matchTime": 42.562,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.4,
+      "health": 2.5,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:17.183Z",
+      "matchTime": 42.962,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 6.4,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:17.983Z",
+      "matchTime": 43.762,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 5.9,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:18.237Z",
+      "matchTime": 44.016,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 2,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:19.184Z",
+      "matchTime": 44.963,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 5.4,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:19.243Z",
+      "matchTime": 45.022,
+      "type": "decision",
+      "player": "Bot2",
+      "state": {
+        "name": "Bot2",
+        "health": 5.4,
+        "lastAttacker": "Bot3",
+        "opponents": [
+          {
+            "name": "Bot3",
+            "health": 2,
+            "distance": 4.1
+          }
+        ]
+      },
+      "action": "flee",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:19.253Z",
+      "matchTime": 45.032,
+      "type": "decision",
+      "player": "Bot3",
+      "state": {
+        "name": "Bot3",
+        "health": 2,
+        "lastAttacker": "Bot2",
+        "opponents": [
+          {
+            "name": "Bot2",
+            "health": 5.4,
+            "distance": 4.1
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot2",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:19.783Z",
+      "matchTime": 45.562,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.2,
+      "health": 5.2,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:20.333Z",
+      "matchTime": 46.112,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.4,
+      "health": 4.8,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:21.033Z",
+      "matchTime": 46.812,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 4.3,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:24.243Z",
+      "matchTime": 50.022,
+      "type": "decision",
+      "player": "Bot2",
+      "state": {
+        "name": "Bot2",
+        "health": 4.3,
+        "lastAttacker": "Bot3",
+        "opponents": [
+          {
+            "name": "Bot3",
+            "health": 2,
+            "distance": 5.8
+          }
+        ]
+      },
+      "action": "flee",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:24.251Z",
+      "matchTime": 50.03,
+      "type": "decision",
+      "player": "Bot3",
+      "state": {
+        "name": "Bot3",
+        "health": 2,
+        "lastAttacker": "Bot2",
+        "opponents": [
+          {
+            "name": "Bot2",
+            "health": 4.3,
+            "distance": 5.8
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot2",
+      "chat": "Nowhere to hide, Bot2.",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:24.283Z",
+      "matchTime": 50.062,
+      "type": "chat",
+      "player": "Bot3",
+      "message": "Nowhere to hide, Bot2."
+    },
+    {
+      "timestamp": "2026-12-28T19:16:24.635Z",
+      "matchTime": 50.414,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 3.8,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:25.185Z",
+      "matchTime": 50.964,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.1,
+      "health": 3.7,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:25.733Z",
+      "matchTime": 51.512,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.4,
+      "health": 3.2,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:26.434Z",
+      "matchTime": 52.213,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 2.7,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:26.979Z",
+      "matchTime": 52.758,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.4,
+      "health": 2.3,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:27.679Z",
+      "matchTime": 53.458,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 1.8,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:28.279Z",
+      "matchTime": 54.058,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 1.3,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:28.979Z",
+      "matchTime": 54.758,
+      "type": "damage",
+      "player": "Bot2",
+      "amount": 0.5,
+      "health": 0.8,
+      "attacker": "Bot3"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:29.240Z",
+      "matchTime": 55.019,
+      "type": "decision",
+      "player": "Bot2",
+      "state": {
+        "name": "Bot2",
+        "health": 0.8,
+        "lastAttacker": "Bot3",
+        "opponents": [
+          {
+            "name": "Bot3",
+            "health": 2,
+            "distance": 3.6
+          }
+        ]
+      },
+      "action": "attack",
+      "target": "Bot3",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:29.249Z",
+      "matchTime": 55.028,
+      "type": "decision",
+      "player": "Bot3",
+      "state": {
+        "name": "Bot3",
+        "health": 2,
+        "lastAttacker": "Bot2",
+        "opponents": [
+          {
+            "name": "Bot2",
+            "health": 0.8,
+            "distance": 3.6
+          }
+        ]
+      },
+      "action": "flee",
+      "chat": "Tactical retreat!",
+      "source": "scripted"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:29.280Z",
+      "matchTime": 55.059,
+      "type": "chat",
+      "player": "Bot3",
+      "message": "Tactical retreat!"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:29.487Z",
+      "matchTime": 55.266,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 1.5,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:29.980Z",
+      "matchTime": 55.759,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.4,
+      "health": 1.1,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:30.829Z",
+      "matchTime": 56.608,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.5,
+      "health": 0.6,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:31.379Z",
+      "matchTime": 57.158,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.4,
+      "health": 0.2,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:32.081Z",
+      "matchTime": 57.86,
+      "type": "damage",
+      "player": "Bot3",
+      "amount": 0.2,
+      "health": 0,
+      "attacker": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:32.092Z",
+      "matchTime": 57.871,
+      "type": "death",
+      "player": "Bot3",
+      "killer": "Bot2"
+    },
+    {
+      "timestamp": "2026-12-28T19:16:32.146Z",
+      "matchTime": 57.925,
+      "type": "match_end",
+      "reason": "last_bot_standing",
+      "winner": "Bot2",
+      "survivors": [
+        {
+          "name": "Bot2",
+          "health": 0.7982383966445923
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T19:18:52.224Z",
+      "matchTime": 198.003,
+      "type": "error",
+      "player": "Bot2",
+      "message": "client timed out after 30000 milliseconds"
+    }
+  ]
+}

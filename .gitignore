@@ -1,0 +1,5 @@
+node_modules
+# Videos are too big for GitHub (100 MB per file); the event logs are kept.
+output/*
+!output/*.json
+.env

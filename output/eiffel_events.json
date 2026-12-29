@@ -1,0 +1,103 @@
+{
+  "build": "Eiffel Tower",
+  "blocks": 3364,
+  "events": [
+    {
+      "timestamp": "2026-12-28T19:35:44.287Z",
+      "matchTime": 0,
+      "type": "match_start"
+    },
+    {
+      "timestamp": "2026-12-28T19:35:44.300Z",
+      "matchTime": 0.013,
+      "type": "chat",
+      "player": "Bot1",
+      "message": "Let's build the Eiffel Tower!"
+    },
+    {
+      "timestamp": "2026-12-28T19:36:28.323Z",
+      "matchTime": 44.036,
+      "type": "milestone",
+      "height": 14,
+      "placed": 1534
+    },
+    {
+      "timestamp": "2026-12-28T19:36:28.332Z",
+      "matchTime": 44.045,
+      "type": "chat",
+      "player": "Bot3",
+      "message": "First floor done!"
+    },
+    {
+      "timestamp": "2026-12-28T19:36:54.330Z",
+      "matchTime": 70.043,
+      "type": "milestone",
+      "height": 29,
+      "placed": 2446
+    },
+    {
+      "timestamp": "2026-12-28T19:36:54.337Z",
+      "matchTime": 70.05,
+      "type": "chat",
+      "player": "Bot2",
+      "message": "Second floor done!"
+    },
+    {
+      "timestamp": "2026-12-28T19:37:19.751Z",
+      "matchTime": 95.464,
+      "type": "builder_done",
+      "player": "Bot3",
+      "placed": 796
+    },
+    {
+      "timestamp": "2026-12-28T19:37:22.796Z",
+      "matchTime": 98.509,
+      "type": "builder_done",
+      "player": "Bot4",
+      "placed": 837
+    },
+    {
+      "timestamp": "2026-12-28T19:37:23.279Z",
+      "matchTime": 98.992,
+      "type": "builder_done",
+      "player": "Bot2",
+      "placed": 837
+    },
+    {
+      "timestamp": "2026-12-28T19:37:26.842Z",
+      "matchTime": 102.555,
+      "type": "milestone",
+      "height": 69,
+      "placed": 3338
+    },
+    {
+      "timestamp": "2026-12-28T19:37:26.850Z",
+      "matchTime": 102.563,
+      "type": "chat",
+      "player": "Bot1",
+      "message": "We made it to the top floor!"
+    },
+    {
+      "timestamp": "2026-12-28T19:37:31.359Z",
+      "matchTime": 107.072,
+      "type": "builder_done",
+      "player": "Bot1",
+      "placed": 894
+    },
+    {
+      "timestamp": "2026-12-28T19:37:32.654Z",
+      "matchTime": 108.367,
+      "type": "build_end",
+      "blocks": 3364,
+      "missing": 0,
+      "filmed": 3364
+    },
+    {
+      "timestamp": "2026-12-28T19:37:32.663Z",
+      "matchTime": 108.376,
+      "type": "chat",
+      "player": "Bot1",
+      "message": "Voila! The Eiffel Tower is finished."
+    }
+  ]
+}
