@@ -1,7 +1,7 @@
 name: mc-ai-arena
 
 services:
-  # Throwaway arena server. Ports are bound to 127.0.0.1, so only this PC can join.
+  # Throwaway arena server. Only this PC can join, unless BIND_ADDRESS in .env names one of its network addresses.
   # EULA=TRUE accepts the Minecraft EULA: https://aka.ms/MinecraftEULA
   arena:
     image: itzg/minecraft-server:latest
@@ -18,10 +18,10 @@ services:
       VIEW_DISTANCE: "6"
       ALLOW_FLIGHT: "TRUE"
       ENABLE_RCON: "TRUE"
-      RCON_PASSWORD: local-arena-only
+      RCON_PASSWORD: ${RCON_PASSWORD:-local-arena-only}
     ports:
-      - "127.0.0.1:25570:25565"
-      - "127.0.0.1:25580:25575"
+      - "${BIND_ADDRESS:-127.0.0.1}:25570:25565"
+      - "${BIND_ADDRESS:-127.0.0.1}:25580:25575"
 
   # Plays a match and films it without a Minecraft client:
   #   docker compose run --rm match

@@ -1,0 +1,22 @@
+name: mc-ai-bots
+
+# Runs the bots and draws the video on this PC, against an arena server on another one.
+#   docker compose -f docker-compose.laptop.yml run --rm bots                  (match)
+#   docker compose -f docker-compose.laptop.yml run --rm bots node build.js    (Eiffel Tower)
+services:
+  bots:
+    build: .
+    shm_size: 1gb
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MC_HOST: ${SERVER_ADDRESS:?Set SERVER_ADDRESS in .env to the address of the server PC}
+      MC_PORT: "25570"
+      RCON_HOST: ${SERVER_ADDRESS}
+      RCON_PORT: "25580"
+      RCON_PASSWORD: ${RCON_PASSWORD:?Set RCON_PASSWORD in .env to the one the server uses}
+      RECORDER: viewer
+      SPECTATOR_NAME: ""
+    volumes:
+      - ./output:/app/output

@@ -45,12 +45,15 @@ const KIT = [
 
 export async function openArena (cfg) {
   let rcon
+  const deadline = Date.now() + 60000 // the server may still be starting
   for (let attempt = 1; ; attempt++) {
     try {
       rcon = await Rcon.connect(cfg)
       break
     } catch (err) {
-      if (attempt >= 30) throw new Error(`RCON not reachable at ${cfg.host}:${cfg.port} (${err.message})`)
+      if (/auth|password/i.test(err.message)) throw new Error('The server refused RCON_PASSWORD. Use the same one as in the server PC\'s .env')
+      if (Date.now() > deadline) throw new Error(`RCON not reachable at ${cfg.host}:${cfg.port} (${err.message})`)
+      if (attempt === 1) console.log(`Waiting for the server at ${cfg.host}:${cfg.port} (${err.message}) ...`)
       await new Promise(resolve => setTimeout(resolve, 2000))
     }
   }

@@ -70,6 +70,32 @@ npm start
 
 To move yourself again: `docker exec mc-ai-arena rcon-cli "tp YourName 0 73 13 facing 0 65 0"`
 
+## Server on one PC, bots and video on another
+
+The server PC only runs Minecraft. The other PC runs the bots, draws the video and keeps it in its own `output` folder.
+Use a private network: the same home network, or a VPN such as Tailscale. Never forward these ports on your router,
+because the arena accepts any player name and RCON isn't encrypted.
+
+**Server PC:** in `.env`, set `BIND_ADDRESS` to this PC's address on that network and `RCON_PASSWORD` to a long random
+password. Then start the arena:
+
+```powershell
+docker compose up -d --wait arena
+```
+
+If the bots PC cannot connect, allow TCP ports 25570 and 25580 in the server PC's firewall, from the local network only.
+
+**Bots PC** (needs Docker Desktop): in `.env`, set `SERVER_ADDRESS` to the same address and use the same `RCON_PASSWORD`.
+Then run a match or the tower build:
+
+```powershell
+docker compose -f docker-compose.laptop.yml run --rm bots
+```
+
+```powershell
+docker compose -f docker-compose.laptop.yml run --rm bots node build.js
+```
+
 ## Stop the arena
 
 ```powershell
