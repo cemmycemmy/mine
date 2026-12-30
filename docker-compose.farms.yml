@@ -1,0 +1,38 @@
+name: mc-farms
+
+# The farm test world of FARMS.md, apart from the arena, the film sets and the islands:
+#   docker compose -f docker-compose.farms.yml up -d --wait
+services:
+  farms:
+    image: itzg/minecraft-server:latest
+    container_name: mc-farms
+    restart: unless-stopped
+    environment:
+      EULA: "TRUE" # accepts the Minecraft EULA: https://aka.ms/MinecraftEULA
+      TYPE: FABRIC
+      VERSION: "26.4.1" # 26.4 had a spawning bug in older chunks
+      MODRINTH_PROJECTS: "carpet:26.4.1" # /player keeps the farms awake without a real player
+      MEMORY: ${FARMS_MEMORY:-4G}
+      ONLINE_MODE: "TRUE" # no bots log in here, only real players
+      MODE: creative
+      DIFFICULTY: normal
+      SEED: "20261230" # always the same Nether
+      LEVEL_TYPE: "minecraft:flat"
+      # Solid ground up to y=63, so no slimes appear on it.
+      GENERATOR_SETTINGS: '{"layers":[{"block":"minecraft:bedrock","height":1},{"block":"minecraft:stone","height":123},{"block":"minecraft:dirt","height":3},{"block":"minecraft:grass_block","height":1}],"biome":"minecraft:plains"}'
+      GENERATE_STRUCTURES: "false"
+      SPAWN_PROTECTION: "0"
+      VIEW_DISTANCE: "10"
+      SIMULATION_DISTANCE: "10" # below 8, mobs would not appear in the full area around a player
+      ALLOW_FLIGHT: "TRUE"
+      MAX_TICK_TIME: "-1" # an hour in fast motion must not count as a crash
+      PAUSE_WHEN_EMPTY_SECONDS: "0"
+      ENABLE_RCON: "TRUE"
+      RCON_PASSWORD: ${RCON_PASSWORD:-local-arena-only}
+    volumes:
+      - world:/data
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:25572:25565"
+      - "${BIND_ADDRESS:-127.0.0.1}:25582:25575"
+volumes:
+  world:
