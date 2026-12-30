@@ -3,19 +3,19 @@
 Three known Minecraft farms on their own server, built and measured by a script. They are the baselines from section 6 of the farm
 reference: as long as they give the known numbers, the test setup can be trusted to judge new designs.
 
-Status on 2026-12-30: **built and measured on the laptop. All three match.** The server PC still has to start its own copy, see below.
+Status on 2026-12-30: **running on the server PC. All three match.** They were tested on the laptop first.
 
 ## Results
 
 Java 26.4.1, in fast motion, after a warm-up of 5 minutes.
 
-| Farm | Measured | Reference | Game time |
+| Farm, items an hour | Server PC, 1 hour | Laptop | Reference |
 |---|---|---|---|
-| Sugar cane row, 32 plants | 106 an hour, 3.3 per plant | 3.3 per plant, calculated | 3 hours |
-| Iron pod, 3 villagers | 337 ingots an hour | 240 to 400 | 3 hours, 9 nights |
-| Gold farm, 4 floors | 2,947 and 2,980 nuggets an hour, about 330 ingots | 3,262 | 2 separate hours |
+| Sugar cane row, 32 plants | 112 | 106, over 3 hours | 106: 3.3 per plant, calculated |
+| Iron pod, 3 villagers | 338 ingots | 337, over 3 hours and 9 nights | 240 to 400 |
+| Gold farm, 4 floors | 3,085 nuggets, about 340 ingots | 2,947 and 2,980, 1 hour each | 3,262 |
 
-Gold is about 9% under its source in both hours. The reason is not known; the site in the Nether is a different one. 20% is accepted.
+Gold is 5 to 10% under its source in all three hours. The reason is not known; the site in the Nether is a different one. 20% is accepted.
 
 ## The designs
 
@@ -51,7 +51,7 @@ node farms.js build
 node farms.js measure
 ```
 
-`measure` takes about 5 minutes for one hour of game time and saves the numbers in `output/farms`. Add a farm (`cane`, `iron`, `gold`) to build or measure
+`measure` takes about 12 minutes on the server PC for one hour of game time and saves the numbers in `output/farms`. Add a farm (`cane`, `iron`, `gold`) to build or measure
 only that one, and `--minutes 180` for a longer test. Ten minutes are too short to judge: cane then gave 120 instead of 106. `status` shows the chests and whether everyone is alive. `build` starts from scratch, so it
 also empties the chests.
 
