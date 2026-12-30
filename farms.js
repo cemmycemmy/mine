@@ -1,27 +1,29 @@
-// Three working farms on their own server, see FARMS.md. Needs the farm server:
+// Working farms on their own server, see FARMS.md. Needs the farm server:
 //   docker compose -f docker-compose.farms.yml up -d --wait
 //
-//   node farms.js build [cane|iron|gold]      builds all three, or one, from scratch
+//   node farms.js build [cane|iron|gold|ice]  builds all of them, or one, from scratch
 //   node farms.js start                       brings the stand-in players back, for example after a restart of the server
 //   node farms.js stop                        sends them away, and the farms stand still
 //   node farms.js status                      what is in the chests, and is everyone alive?
-//   node farms.js measure [cane|iron|gold]    items an hour, in fast motion
+//   node farms.js measure [cane|iron|gold|ice]    items an hour, in fast motion
 //       --minutes 60                          game time to measure
+//       --floors 4                            floors of the gold farm, 4 to 16. Use the same number for build and measure
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { parseArgs } from 'node:util'
 import { settings } from './src/farms/settings.js'
 import { openWorld, sleep } from './src/farms/world.js'
 import { cane } from './src/farms/cane.js'
 import { iron } from './src/farms/iron.js'
-import { gold } from './src/farms/gold.js'
+import { ice } from './src/farms/ice.js'
+import { goldFarm } from './src/farms/gold.js'
 
-const FARMS = { cane, iron, gold }
 const WARM_UP = 6000 // ticks. Mobs have to fill the area first
-const { values, positionals: [command, ...names] } = parseArgs({ allowPositionals: true, options: { minutes: { type: 'string', default: '60' } } })
+const { values, positionals: [command, ...names] } = parseArgs({ allowPositionals: true, options: { minutes: { type: 'string', default: '60' }, floors: { type: 'string', default: '4' } } })
+const FARMS = { cane, iron, ice, gold: goldFarm(Number(values.floors)) }
 const minutes = Number(values.minutes)
 const unknown = names.filter(n => !FARMS[n])
 if (!['build', 'start', 'stop', 'status', 'measure'].includes(command) || unknown.length || !(minutes >= 1 && minutes <= 600)) {
-  console.log('Use: node farms.js build | start | stop | status | measure   [cane] [iron] [gold]   [--minutes 60]')
+  console.log('Use: node farms.js build | start | stop | status | measure   [cane] [iron] [gold] [ice]   [--minutes 60] [--floors 4]')
   process.exit(1)
 }
 const chosen = Object.entries(FARMS).filter(([name]) => !names.length || names.includes(name))
@@ -70,17 +72,19 @@ if (command === 'build') {
       for (const [item, count] of Object.entries(found)) total[name][item] = (total[name][item] ?? 0) + count
       items[name] = { ...total[name] }
     }
-    samples.push({ hours, items })
+    const state = {}
+    for (const [name, farm] of chosen) state[name] = await farm.status(world)
+    samples.push({ hours, items, state })
     console.log(`${Math.round(hours * 60)} min: ${chosen.map(([name, f]) => `${name} ${items[name][f.product] ?? 0}`).join(', ')}`)
   }
   const { hours, items } = samples.at(-1)
   const results = chosen.map(([name, f]) => {
     const perHour = Math.round((items[name][f.product] ?? 0) / hours)
-    return { farm: name, product: f.product, perHour, reference: f.expected.text, ok: perHour >= f.expected.low && perHour <= f.expected.high, all: items[name] }
+    return { farm: name, product: f.product, perHour, reference: f.expected?.text ?? 'none', ok: f.expected && perHour >= f.expected.low && perHour <= f.expected.high, ...(f.floors && { floors: f.floors, blocks: f.blocks, perBlock: +(perHour / f.blocks).toFixed(2) }), all: items[name] }
   })
-  for (const r of results) console.log(`${r.ok ? 'OK  ' : 'LOOK'} ${r.farm}: ${r.perHour} ${r.product} an hour. Reference: ${r.reference}`)
+  for (const r of results) console.log(`${r.ok ? 'OK  ' : r.reference === 'none' ? 'NEW ' : 'LOOK'} ${r.farm}${r.floors ? `, ${r.floors} floors` : ''}: ${r.perHour} ${r.product} an hour. Reference: ${r.reference}`)
   mkdirSync(settings.outputDir, { recursive: true })
-  const file = `${settings.outputDir}/${new Date().toISOString().slice(0, 19).replace(/:/g, '-')}.json`
+  const file = `${settings.outputDir}/${new Date().toISOString().slice(0, 19).replace(/:/g, '-')}${names.length === 1 ? `-${names[0]}` : ''}${values.floors === '4' ? '' : `-${values.floors}-floors`}.json`
   writeFileSync(file, JSON.stringify({ gameHours: hours, realSeconds: Math.round((Date.now() - clock) / 1000), results, samples }, null, 1))
   console.log(`Saved: ${file}`)
 }
